@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 40" width="900" height="40" role="img" aria-label="ornament">
+  <g stroke="#7C6A45" stroke-width="1" fill="none">
+    <line x1="0" y1="20" x2="392" y2="20"/>
+    <line x1="508" y1="20" x2="900" y2="20"/>
+    <line x1="330" y1="14" x2="392" y2="20" stroke-opacity="0.5"/>
+    <line x1="330" y1="26" x2="392" y2="20" stroke-opacity="0.5"/>
+    <line x1="508" y1="14" x2="570" y2="20" stroke-opacity="0.5"/>
+    <line x1="508" y1="26" x2="570" y2="20" stroke-opacity="0.5"/>
+  </g>
+  <g fill="#C8A45C">
+    <path d="M450 20 l9 -9 l9 9 l-9 9 z"/>
+    <path d="M410 20 l4 -4 l4 4 l-4 4 z" fill-opacity="0.7"/>
+    <path d="M486 20 l4 -4 l4 4 l-4 4 z" fill-opacity="0.7"/>
+  </g>
+</svg>

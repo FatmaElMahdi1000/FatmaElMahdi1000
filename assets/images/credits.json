@@ -1,0 +1,97 @@
+﻿[
+    {
+        "value":  [
+                      {
+                          "key":  "raven",
+                          "file":  "assets\\images\\raven.jpg",
+                          "title":  "File:A raven perched atop a spruce tree (26651894-7473-4e49-963c-50866fe43a16).jpg",
+                          "page":  "https://commons.wikimedia.org/wiki/File:A_raven_perched_atop_a_spruce_tree_(26651894-7473-4e49-963c-50866fe43a16).jpg",
+                          "artist":  "Mary Lewandowski",
+                          "license":  "Public domain",
+                          "licenseUrl":  ""
+                      },
+                      {
+                          "key":  "gargoyle",
+                          "file":  "assets\\images\\gargoyle.jpg",
+                          "title":  "File:Gargoyle.jpg",
+                          "page":  "https://commons.wikimedia.org/wiki/File:Gargoyle.jpg",
+                          "artist":  "Ad Meskens",
+                          "license":  "CC BY-SA 3.0",
+                          "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0"
+                      },
+                      {
+                          "key":  "stone-arch",
+                          "file":  "assets\\images\\stone-arch.jpg",
+                          "title":  "File:CloisterCathCV.JPG",
+                          "page":  "https://commons.wikimedia.org/wiki/File:CloisterCathCV.JPG",
+                          "artist":  "AlejandroLinaresGarcia",
+                          "license":  "CC BY-SA 4.0",
+                          "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0"
+                      }
+                  ],
+        "Count":  3
+    },
+    {
+        "key":  "hero-nevermore",
+        "file":  "assets\\images\\hero-nevermore.jpg",
+        "title":  "File:Ambulatory ceiling - Cathedral Saint-Etienne in Toulouse.jpg",
+        "page":  "https://commons.wikimedia.org/wiki/File:Ambulatory_ceiling_-_Cathedral_Saint-Etienne_in_Toulouse.jpg",
+        "artist":  "PierreSelim",
+        "license":  "CC BY 3.0",
+        "licenseUrl":  "https://creativecommons.org/licenses/by/3.0"
+    },
+    {
+        "key":  "moon-forest",
+        "file":  "assets\\images\\moon-forest.jpg",
+        "title":  "File:Foggy Austrian forest (24612532848).jpg",
+        "page":  "https://commons.wikimedia.org/wiki/File:Foggy_Austrian_forest_(24612532848).jpg",
+        "artist":  "Hannes Flo from Austria",
+        "license":  "CC BY 2.0",
+        "licenseUrl":  "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+        "key":  "dark-library",
+        "file":  "assets\\images\\dark-library.jpg",
+        "title":  "File:Chethams Library Reading Room.jpg",
+        "page":  "https://commons.wikimedia.org/wiki/File:Chethams_Library_Reading_Room.jpg",
+        "artist":  "Michael D Beckwith",
+        "license":  "CC BY 3.0",
+        "licenseUrl":  "https://creativecommons.org/licenses/by/3.0"
+    },
+    {
+        "key":  "cemetery-fog",
+        "file":  "assets\\images\\cemetery-fog.jpg",
+        "title":  "File:Camp Creek Cemetery tombstones 1.JPG",
+        "page":  "https://commons.wikimedia.org/wiki/File:Camp_Creek_Cemetery_tombstones_1.JPG",
+        "artist":  "Ammodramus",
+        "license":  "CC0",
+        "licenseUrl":  "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+        "key":  "old-town-night",
+        "file":  "assets\\images\\old-town-night.jpg",
+        "title":  "File:Church of St Nicholas Old Town Square Evening (2541118876).jpg",
+        "page":  "https://commons.wikimedia.org/wiki/File:Church_of_St_Nicholas_Old_Town_Square_Evening_(2541118876).jpg",
+        "artist":  "Tony Hisgett from Birmingham, UK",
+        "license":  "CC BY 2.0",
+        "licenseUrl":  "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+        "key":  "chandelier-dark",
+        "file":  "assets\\images\\chandelier-dark.jpg",
+        "title":  "File:Geometric white pendant lamp chandelier.jpg",
+        "page":  "https://commons.wikimedia.org/wiki/File:Geometric_white_pendant_lamp_chandelier.jpg",
+        "artist":  "Oleslawlama",
+        "license":  "CC BY-SA 4.0",
+        "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+        "key":  "bookshelf-dark",
+        "file":  "assets/images/bookshelf-dark.jpg",
+        "title":  "File:Older woman reading a book indoors in a cozy wooden space.jpg",
+        "page":  "https://commons.wikimedia.org/wiki/File:Older_woman_reading_a_book_indoors_in_a_cozy_wooden_space.jpg",
+        "artist":  "Shixart1985",
+        "license":  "CC BY 2.0",
+        "licenseUrl":  "https://creativecommons.org/licenses/by/2.0"
+    }
+]

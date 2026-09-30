@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="crest">
+  <defs>
+    <radialGradient id="cg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#1B1626"/>
+      <stop offset="100%" stop-color="#08080C"/>
+    </radialGradient>
+  </defs>
+  <rect width="120" height="120" fill="url(#cg)"/>
+  <g fill="none" stroke="#C8A45C" stroke-opacity="0.75" stroke-width="1.2">
+    <circle cx="60" cy="60" r="40"/>
+    <circle cx="60" cy="60" r="46" stroke-opacity="0.3"/>
+    <path d="M60 14 l9 18 h-18 z" fill="#C8A45C" fill-opacity="0.85" stroke="none"/>
+    <path d="M60 106 l-9 -18 h18 z" fill="#C8A45C" fill-opacity="0.5" stroke="none"/>
+  </g>
+  <g font-family="Georgia, serif" font-size="30" fill="#ECE3D6" text-anchor="middle">
+    <text x="60" y="72">F</text>
+  </g>
+</svg>

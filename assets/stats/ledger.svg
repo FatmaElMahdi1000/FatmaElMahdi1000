@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="Repository ledger: 44 repositories, 22 followers, member since 2023">
+  <defs>
+    <linearGradient id="lg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C6A45"/>
+      <stop offset="100%" stop-color="#C8A45C"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="300" fill="#0C0C12"/>
+  <g fill="none" stroke="#7C6A45" stroke-width="1">
+    <rect x="10" y="10" width="980" height="280" stroke-opacity="0.5"/>
+    <line x1="410" y1="46" x2="410" y2="254" stroke-opacity="0.35"/>
+  </g>
+  <g fill="none" stroke="#C8A45C" stroke-width="1.1" stroke-opacity="0.7">
+    <path d="M10 34 L10 10 L34 10"/>
+    <path d="M990 34 L990 10 L966 10"/>
+    <path d="M10 266 L10 290 L34 290"/>
+    <path d="M990 266 L990 290 L966 290"/>
+  </g>
+  <text x="56" y="52" font-family="Verdana, Geneva, sans-serif" font-size="10.5" letter-spacing="3.4" fill="#9A9384">THE LEDGER</text>
+  <text x="470" y="52" font-family="Verdana, Geneva, sans-serif" font-size="10.5" letter-spacing="3.4" fill="#9A9384">PRIMARY LANGUAGE BY REPOSITORY</text>
+  <line x1="56" y1="62" x2="230" y2="62" stroke="#C8A45C" stroke-width="1.2"/>
+  <path d="M240 62 l6 -6 l6 6 l-6 6 z" fill="#C8A45C"/>
+  <line x1="262" y1="62" x2="330" y2="62" stroke="#C8A45C" stroke-width="1" stroke-opacity="0.45"/>
+    <text x="56" y="96" font-family="Verdana, Geneva, sans-serif" font-size="10.5" letter-spacing="3.4" fill="#C8A45C">REPOSITORIES</text>
+    <text x="56" y="148" font-family="Georgia, 'Times New Roman', serif" font-size="50" fill="#ECE3D6">44</text>
+    <text x="150" y="148" font-family="'Cascadia Code', Consolas, monospace" font-size="12" fill="#9A9384">public</text>    <text x="56" y="174" font-family="Verdana, Geneva, sans-serif" font-size="10.5" letter-spacing="3.4" fill="#C8A45C">FOLLOWERS</text>
+    <text x="56" y="226" font-family="Georgia, 'Times New Roman', serif" font-size="50" fill="#ECE3D6">22</text>
+    <text x="150" y="226" font-family="'Cascadia Code', Consolas, monospace" font-size="12" fill="#9A9384">and counting</text>    <text x="56" y="252" font-family="Verdana, Geneva, sans-serif" font-size="10.5" letter-spacing="3.4" fill="#C8A45C">MEMBER SINCE</text>
+    <text x="56" y="304" font-family="Georgia, 'Times New Roman', serif" font-size="50" fill="#ECE3D6">2023</text>
+    <text x="150" y="304" font-family="'Cascadia Code', Consolas, monospace" font-size="12" fill="#9A9384">building in public</text>
+    <text x="470" y="92" font-family="'Cascadia Code', Consolas, monospace" font-size="13.5" fill="#ECE3D6">Python</text>
+    <text x="900" y="92" font-family="'Cascadia Code', Consolas, monospace" font-size="12.5" fill="#9A9384" text-anchor="end">17 repos  ·  42%</text>
+    <rect x="470" y="102" width="300" height="7" fill="#14141C"/>
+    <rect x="470" y="102" width="300" height="7" fill="#C8A45C" fill-opacity="1"/>    <text x="470" y="126" font-family="'Cascadia Code', Consolas, monospace" font-size="13.5" fill="#ECE3D6">Java</text>
+    <text x="900" y="126" font-family="'Cascadia Code', Consolas, monospace" font-size="12.5" fill="#9A9384" text-anchor="end">9 repos  ·  22%</text>
+    <rect x="470" y="136" width="300" height="7" fill="#14141C"/>
+    <rect x="470" y="136" width="158.8" height="7" fill="#C8A45C" fill-opacity="0.89"/>    <text x="470" y="160" font-family="'Cascadia Code', Consolas, monospace" font-size="13.5" fill="#ECE3D6">C</text>
+    <text x="900" y="160" font-family="'Cascadia Code', Consolas, monospace" font-size="12.5" fill="#9A9384" text-anchor="end">9 repos  ·  22%</text>
+    <rect x="470" y="170" width="300" height="7" fill="#14141C"/>
+    <rect x="470" y="170" width="158.8" height="7" fill="#C8A45C" fill-opacity="0.78"/>    <text x="470" y="194" font-family="'Cascadia Code', Consolas, monospace" font-size="13.5" fill="#ECE3D6">Shell</text>
+    <text x="900" y="194" font-family="'Cascadia Code', Consolas, monospace" font-size="12.5" fill="#9A9384" text-anchor="end">3 repos  ·  8%</text>
+    <rect x="470" y="204" width="300" height="7" fill="#14141C"/>
+    <rect x="470" y="204" width="52.9" height="7" fill="#C8A45C" fill-opacity="0.67"/>    <text x="470" y="228" font-family="'Cascadia Code', Consolas, monospace" font-size="13.5" fill="#ECE3D6">C++</text>
+    <text x="900" y="228" font-family="'Cascadia Code', Consolas, monospace" font-size="12.5" fill="#9A9384" text-anchor="end">1 repos  ·  2%</text>
+    <rect x="470" y="238" width="300" height="7" fill="#14141C"/>
+    <rect x="470" y="238" width="17.6" height="7" fill="#C8A45C" fill-opacity="0.56"/>    <text x="470" y="262" font-family="'Cascadia Code', Consolas, monospace" font-size="13.5" fill="#ECE3D6">JavaScript</text>
+    <text x="900" y="262" font-family="'Cascadia Code', Consolas, monospace" font-size="12.5" fill="#9A9384" text-anchor="end">1 repos  ·  2%</text>
+    <rect x="470" y="272" width="300" height="7" fill="#14141C"/>
+    <rect x="470" y="272" width="17.6" height="7" fill="#C8A45C" fill-opacity="0.45"/>
+  <text x="56" y="278" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" fill="#7C6A45">snapshot 30 Sep 2026  ·  self-hosted, generated from the GitHub API  ·  no external image service</text>
+</svg>
