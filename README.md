@@ -10,6 +10,10 @@
   <strong>Junior Software Engineer | Software Development | Java · TypeScript · Node.js</strong>
 </p>
 
+<p align="center">
+  <img src="./assets/signal-flow.svg" alt="Animated signal line" width="1000">
+</p>
+
 ## ◆ The Record
 
 I am a **Junior Software Engineer** at **Varthak Technologies Pvt Ltd**.
@@ -138,52 +142,11 @@ the point of the project is structural discipline, not visual polish.
   <img src="./assets/band-creed.svg" alt="Engineering credo" width="1000">
 </p>
 
-## ◆ How I Build
-
-A backend request pattern I practice and continue to refine:
-
-```
-        HTTP client
-             │
-             ▼
-   ┌─────────────────────────────┐
-   │  Controller  @RestController│  transport, status codes, validation
-   └──────────────┬──────────────┘
-                  │  DTO  ←  MapStruct, never entities across the wire
-   ┌──────────────▼──────────────┐
-   │  Service     @Transactional │  business rules, transaction boundaries
-   └──────────────┬──────────────┘
-                  │  Entity
-   ┌──────────────▼──────────────┐
-   │  Repository  Spring Data JPA│  queries stay here; no SQL leaks upward
-   └──────────────┬──────────────┘
-                  │  JDBC · Hibernate
-        ┌─────────▼─────────┐        ┌──────────────────┐
-        │ PostgreSQL / Oracle│◄──────►│  Redis (cache)   │
-        └───────────────────┘        └──────────────────┘
-```
-
-**Principles I work by**
-
-- **Separation of concerns** — controller, service, and repository each own one clear responsibility
-- **DTOs at the boundary** — persistence entities should not leak into the API contract
-- **Declarative mapping** — prefer clear mapping over hand-written copy-paste conversion
-- **Transactions at the service layer** — keep business operations consistent and explicit
-- **Repository abstraction** — keep data access concerns behind a clear interface
-- **Explicit failure handling** — meaningful errors, logs, and status codes make debugging possible
-- **Least privilege by default** — data access should be scoped to the right user or context
-
-## ◇ Verification
-
-- **Unit tests** — writing and running tests to verify behavior and catch regressions
-- **Isolation** — using mocks where appropriate so tests stay focused and deterministic
-- **API checks** — validating endpoints and request/response behavior with tools like Postman
-- **Edge cases** — checking nulls, boundaries, empty results, and failure paths
-- **Data verification** — confirming expected outcomes with SQL/PostgreSQL checks when needed
 
 <p align="center">
-  <img src="./assets/band-craft.svg" alt="Operational discipline" width="1000">
+  <img src="./assets/signal-flow.svg" alt="Animated signal line" width="1000">
 </p>
+
 
 ## ◈ Currently
 
