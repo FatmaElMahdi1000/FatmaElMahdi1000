@@ -138,6 +138,32 @@ the point of the project is structural discipline, not visual polish.
 
 [`Repository →`](https://github.com/FatmaElMahdi1000/Multi-User_Task_Management_System_DeskTop_App)
 
+---
+
+
+
+A front-end **compiler simulator** for a defined subset of **C**, built to demonstrate the complete
+pipeline: source code → **lexical analysis** → **syntax analysis** → **semantic analysis** — where
+each phase genuinely consumes the previous phase's output (the parser and semantic analyzer receive
+the scanner's token stream; no phase re-tokenizes raw source).
+
+- **Scanner (Lexer)** — regex-based tokenization with line/column tracking; classifies lexemes using
+  database-backed lexical definitions (PostgreSQL) with built-in C fallbacks; reports lexical errors
+  and builds a symbol table; caches results in the database for repeated compilations
+- **Parser** — recursive-descent (LL-style, top-down) implementation of a documented CFG covering
+  declarations, assignments, arithmetic expressions with precedence, if/else, while, or
+  loops and blocks; emits left-most derivation steps and syntax errors with line/column position
+- **Semantic analyzer** — two-pass analysis over scanner tokens: builds a symbol table from
+  declarations, then reports undeclared variables, duplicate declarations, type incompatibilities,
+  and invalid control-flow conditions with category, identifier, line, and hint
+- **Modular monolith architecture** — one deployable Next.js application, internally split into phase
+  modules (lexer, parser, semantic, lexical definitions), each with a domain, service (dependency
+  injection over a repository interface), and Drizzle/PostgreSQL implementation
+- **Stack:** TypeScript · Next.js (API routes) · PostgreSQL · Drizzle ORM · Zod · HTML/CSS/JavaScript frontend
+
+[Repository →](https://github.com/FatmaElMahdi1000/Compiler) · [README →](https://github.com/FatmaElMahdi1000/Compiler#readme) · [Lexer analysis →](https://github.com/FatmaElMahdi1000/Compiler/blob/master/LEXER_ANALYSIS.md)
+
+---
 <p align="center">
   <img src="./assets/band-creed.svg" alt="Engineering credo" width="1000">
 </p>
