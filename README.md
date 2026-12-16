@@ -144,10 +144,15 @@ the point of the project is structural discipline, not visual polish.
   <img src="./assets/plate-06-compiler.svg" alt="Case file 06 — Mini Compiler (CS621 Coursework): Lexer, Parser and Semantic Analyzer" width="1000">
 </p>
 
-A front-end **compiler simulator** for a defined subset of **C** (CS621 Systems Programming coursework),
-demonstrating the full pipeline: source code → lexical analysis → syntax analysis → semantic analysis —
-where each phase consumes the previous phase's output and no phase re-tokenizes raw source.
+A **full-stack TypeScript compiler simulator** for a defined subset of **C** (CS621 Systems Programming
+coursework) — a lightweight browser frontend calling **Next.js API routes** as the backend — demonstrating
+the full pipeline: source code → lexical analysis → syntax analysis → semantic analysis, where each phase
+consumes the previous phase's output and no phase re-tokenizes raw source.
 
+- **Frontend** — a plain HTML/CSS/JavaScript page that sends source code to the lexer, then forwards the
+  returned **token stream** to the parser and semantic endpoints and shows all three phase panels separately
+- **Backend (TypeScript / Next.js API routes)** — `lexer`, `parser`, `semantic`, and `lexicaldefinitions`
+  modules exposing REST endpoints; the parser and semantic routes reject raw `sourceCode` and accept scanner tokens only
 - **Scanner (lexer)** — regex tokenization with line/column tracking; lexemes classified from
   database-backed lexical definitions (**PostgreSQL**) with built-in C fallbacks; lexical errors,
   symbol table, and scan caching
