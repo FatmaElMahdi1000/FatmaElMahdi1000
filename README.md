@@ -144,7 +144,7 @@ the point of the project is structural discipline, not visual polish.
 
 ### Case file 06 — Mini Compiler (CS621 Coursework): Lexer, Parser & Semantic Analyzer
 
-A front-end **compiler simulator** for a defined subset of **C** (CS621 Systems Programming coursework), built to demonstrate the complete for a defined subset of **C**, built to demonstrate the complete
+A front-end **compiler simulator** for a defined subset of **C** (CS621 Systems Programming coursework), built to demonstrate the complete
 pipeline: source code → **lexical analysis** → **syntax analysis** → **semantic analysis** — where
 each phase genuinely consumes the previous phase's output (the parser and semantic analyzer receive
 the scanner's token stream; no phase re-tokenizes raw source).
