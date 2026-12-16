@@ -140,32 +140,30 @@ the point of the project is structural discipline, not visual polish.
 
 ---
 
+<p align="center">
+  <img src="./assets/plate-06-compiler.svg" alt="Case file 06 — Mini Compiler (CS621 Coursework): Lexer, Parser and Semantic Analyzer" width="1000">
+</p>
 
+A front-end **compiler simulator** for a defined subset of **C** (CS621 Systems Programming coursework),
+demonstrating the full pipeline: source code → lexical analysis → syntax analysis → semantic analysis —
+where each phase consumes the previous phase's output and no phase re-tokenizes raw source.
 
-### Case file 06 — Mini Compiler (CS621 Coursework): Lexer, Parser & Semantic Analyzer
+- **Scanner (lexer)** — regex tokenization with line/column tracking; lexemes classified from
+  database-backed lexical definitions (**PostgreSQL**) with built-in C fallbacks; lexical errors,
+  symbol table, and scan caching
+- **Parser** — simplified recursive-descent (top-down, one lookahead token) parser for a documented CFG:
+  declarations, assignments, arithmetic precedence, `if`/`else`, `while`, `for`, blocks — emitting
+  left-most derivation steps and syntax errors with line/column positions
+- **Semantic analysis** — two passes over the scanner tokens: build the symbol table from declarations,
+  then report undeclared variables, duplicate declarations, type incompatibilities, and invalid conditions
+- **Modular monolith** — one deployable Next.js application split into phase modules (lexer, parser,
+  semantic, lexical definitions), each with a domain, a service depending only on a repository interface,
+  and a Drizzle/PostgreSQL implementation
 
-A front-end **compiler simulator** for a defined subset of **C** (CS621 Systems Programming coursework), built to demonstrate the complete
-pipeline: source code → **lexical analysis** → **syntax analysis** → **semantic analysis** — where
-each phase genuinely consumes the previous phase's output (the parser and semantic analyzer receive
-the scanner's token stream; no phase re-tokenizes raw source).
-
-- **Scanner (Lexer)** — regex-based tokenization with line/column tracking; classifies lexemes using
-  database-backed lexical definitions (PostgreSQL) with built-in C fallbacks; reports lexical errors
-  and builds a symbol table; caches results in the database for repeated compilations
-- **Parser** — simplified recursive-descent (top-down, one lookahead token) implementation of a documented
-  CFG covering declarations, assignments, arithmetic expressions with precedence, `if`/`else`, `while`,
-  `for` loops and blocks; emits left-most derivation steps and syntax errors with line/column position
-- **Semantic analyzer** — two-pass analysis over scanner tokens: builds a symbol table from
-  declarations, then reports undeclared variables, duplicate declarations, type incompatibilities,
-  and invalid control-flow conditions with category, identifier, line, and hint
-- **Modular monolith architecture** — one deployable Next.js application, internally split into phase
-  modules (lexer, parser, semantic, lexical definitions), each with a domain, service (dependency
-  injection over a repository interface), and Drizzle/PostgreSQL implementation
-- **Stack:** TypeScript · Next.js (API routes) · PostgreSQL · Drizzle ORM · Zod · HTML/CSS/JavaScript frontend
-
-[`Repository →`](https://github.com/FatmaElMahdi1000/Compiler) · [`README →`](https://github.com/FatmaElMahdi1000/Compiler#readme) · [`Lexer analysis →`](https://github.com/FatmaElMahdi1000/Compiler/blob/master/LEXER_ANALYSIS.md) · [`Demo video →`](https://github.com/FatmaElMahdi1000/Compiler/blob/master/docs/compiler_screen_test.mp4)
+[`Repository →`](https://github.com/FatmaElMahdi1000/Compiler) · [`README →`](https://github.com/FatmaElMahdi1000/Compiler#readme) · [`Demo video →`](https://github.com/FatmaElMahdi1000/Compiler/blob/master/docs/compiler_screen_test.mp4)
 
 ---
+
 <p align="center">
   <img src="./assets/band-creed.svg" alt="Engineering credo" width="1000">
 </p>
