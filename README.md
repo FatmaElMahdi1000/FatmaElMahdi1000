@@ -217,7 +217,7 @@ converted into a graph and solved with BFS to reconstruct the shortest path arou
   <sub>Figures are a self-hosted snapshot stored in this repository — nothing is fetched from a third-party card service at render time.</sub>
 </p>
 
-**Also in the vault** — [ConcurrentDataSync](https://github.com/FatmaElMahdi1000/ConcurrentDataSync) (concurrency, caching, and transaction isolation in Spring Boot) · [SQL-based Translation Management System](https://github.com/FatmaElMahdi1000/SQL-based-Translation-Management-System-TMS-) · [Java Spring Boot practice](https://github.com/FatmaElMahdi1000/Backend---Java-Spring-Boot---Practicing) · [ALX system engineering & DevOps](https://github.com/FatmaElMahdi1000/alx-system_engineering-devops) · [Oracle SQL practice](https://github.com/FatmaElMahdi1000/Practicing-Oracle-SQL-) · [C problems](https://github.com/FatmaElMahdi1000/C-Problems)
+**Also in the vault** — [ConcurrentDataSync](https://github.com/FatmaElMahdi1000/ConcurrentDataSync) (concurrency, caching, and transaction isolation in Spring Boot) · [SQL-based Translation Management System](https://github.com/FatmaElMahdi1000/SQL-based-Translation-Management-System-TMS-) · [Java Spring Boot practice](https://github.com/FatmaElMahdi1000/Backend---Java-Spring-Boot---Practicing) · [ALX system engineering & DevOps](https://github.com/FatmaElMahdi1000/alx-system_engineering-devops) · [Oracle SQL practice](https://github.com/FatmaElMahdi1000/Practicing-Oracle-SQL-) · [C problems](https://github.com/FatmaElMahdi1000/C-Problems) ? [BFS Shortest Path (CS666 AI coursework)](https://github.com/FatmaElMahdi1000/bfs-shortest-path-cartesian-paper-implementation)
 
 ## ◇ Connect
 
