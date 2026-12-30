@@ -170,6 +170,24 @@ consumes the previous phase's output and no phase re-tokenizes raw source.
 ---
 
 <p align="center">
+  <img src="./assets/plate-07-bfs.svg" alt="Case file 07 ? BFS Shortest Path (CS666 Coursework): Introduction to AI, Arab Academy" width="1000">
+</p>
+
+A course work implementation of the paper **"Breadth-First Search Approach for Shortest Path Solution in Cartesian Area"** for
+**Introduction to AI (CS 666, Arab Academy for Science, Technology and Maritime Transport)** ? a 2D Cartesian grid is
+converted into a graph and solved with BFS to reconstruct the shortest path around obstacles.
+
+- **Graph construction** ? walkable grid cells become `Map<string, position[]>` nodes with 4-direction neighbors
+- **BFS traversal** ? FIFO queue, visited set, and parent map for level-by-level exploration
+- **Shortest path reconstruction** ? parent pointers walked backward from goal to start, then reversed
+- **Web application** ? student access/add endpoints with **Express**, **PostgreSQL / Drizzle**, and **Zod** validation
+- **Interactive frontend** ? learning page, animated BFS visualization, and published GitHub Pages demo
+
+[`Repository ?`](https://github.com/FatmaElMahdi1000/bfs-shortest-path-cartesian-paper-implementation) ? [`README ?`](https://github.com/FatmaElMahdi1000/bfs-shortest-path-cartesian-paper-implementation#readme) ? [`Live Demo ?`](https://fatmaelmahdi1000.github.io/bfs-shortest-path-cartesian-paper-implementation/)
+
+---
+
+<p align="center">
   <img src="./assets/band-creed.svg" alt="Engineering credo" width="1000">
 </p>
 
